@@ -1,5 +1,6 @@
 (define-module (registers)
 							 #:use-module (ice-9 textual-ports)
+							 #:use-module (ice-9 popen)
 							 #:use-module (ice-9 format)
 							 #:use-module (console)
 
@@ -44,11 +45,12 @@
 		(write-register index content)))
 
 ;; put register's content in primary keyboard
-(define (write-register-to-primary! index)i
+(define (write-register-to-primary index)
 	(let ((content (read-register index))
-				(port (open-output-pipe (register index))))
+				(port (open-output-pipe "xclip -selection p")))
 		(set-port-encoding! port "UTF-8")
-		(put-string )
-		()
+		(display content)
+		(put-string port content)
+		(close-port port)))
 
-(write-primary-to-register 4)
+(write-register-to-primary 4)

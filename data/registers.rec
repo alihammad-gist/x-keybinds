@@ -1,0 +1,44 @@
+%rec: Register
+%typedef: Name_t regexp /^[1-9a-z]$/
+%type: Name Name_t
+%key: Name
+%mandatory: Name
+%mandatory: Content
+
+Name: 1
+Content: abel.bachtold@epictraining.com
+
+Name: b
+Content: are you on a Wayland session?
+
+Name: 2
+Content: 8095
+
+Name: a
+Content: Here's the direct mirror of your JetBrains block. The
+
+Name: t
+Content: (define (key->string k)
+
+Name: f
+Content: cins --type='Register' --expression='Name = "b"' -f 'Name' -v 'b' -f 'Content' -v 'First, create the file and open it in your favorite text edit
+
+Name: 3
+Content: ABEL BACHTOLD
+
+Name: z
+Content: whose name is literally the three characters |, 1, |. The pipe syntax is an R7RS feature that's off by default. Let me check how to actually turn it on, and confirm the bulletproof alternative:
++ 
++ ???
+
+Name: g
+Content: hello world!!
+
+Name: 5
+Content: 6939133
+
+Name: s
+Content: font_family					SauceCodePro NFM Light
++ bold_font						SauceCodePro NFM SemiBold
++ italic_font					SauceCodePro NFM Italic
++ bold_italic_font		SauceCodePro NFM SemiBold Italic
