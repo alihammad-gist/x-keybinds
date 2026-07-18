@@ -21,7 +21,7 @@
 			(format #f "xdotool set_desktop ~a" num))
 		(begin
 			(notify-send
-				(format #f "Couldnt move to invalid workspace ~num" num))
+				(format #f "Couldnt move to invalid workspace ~a" num))
 			#f)))
 
 (define switch-workspace-left (switch-workspace -1))

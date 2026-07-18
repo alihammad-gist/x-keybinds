@@ -5,6 +5,7 @@
 	       #:use-module (console)
 	       #:use-module (recfile-core-cli))
 
+
 (define register-db "/home/ali/.xbindkeys/data/registers.rec")
 
 ;; initialize current registers 

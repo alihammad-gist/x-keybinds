@@ -20,8 +20,7 @@
   (lambda ()
     (let ((content (register-get k)))
       (if (string-null? (or content ""))
-        (notify-send "No Paste" 
-                     (format #f "No conent inside register ~a" k))
+        (notify-send (format #f "No conent inside register ~a" k))
         (begin 
           (clipboard-set! content)
           (usleep 200000) ;; sleep for 200 ms

@@ -18,8 +18,7 @@
 (define (register-key-handler k) ;; returns a closure
   (lambda ()
     (register-put k (primary-get))
-    (notify-send "Copy Successful" 
-                 (format #f "Primary clipboard copied into ~a" k))))
+    (notify-send (format #f "Primary clipboard copied into ~a" k))))
 
 (define (bind-register-keys)
   (for-each

@@ -6,6 +6,7 @@
 							 #:export (focus-window)
 							 #:export (get-workspaces-count)
 							 #:export (get-active-workspace)
+							 #:export (get-active-window)
 							 #:export (valid-workspace?)
 							 #:export (get-window-under-cursor))
 
@@ -19,6 +20,10 @@
 	(string->number 
 		(string-trim-right 
 			(exec-command "xdotool get_desktop"))))
+
+(define (get-active-window)
+		(string-trim-both
+			(exec-command "xdotool getactivewindow")))
 
 (define (get-window-under-cursor)
 	(let* ((output (exec-command "xdotool getmouselocation"))
@@ -35,7 +40,7 @@
 	(string->number 
 		(string-trim-right 
 			(exec-command "xdotool get_num_desktops"))))
-	
+
 (define (valid-workspace? workspace) 
 	(let ((first-workspace 0)
 		(last-workspace (- (get-workspaces-count) 1)))

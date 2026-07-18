@@ -36,5 +36,4 @@
 
 
 (define (options->string options)
-  (format #t "~a" options)
   (string-join (map (cut option->flag <>) options) " ")) 

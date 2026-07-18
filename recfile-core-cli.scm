@@ -11,7 +11,6 @@
 		      (options->string options)
 		      database))
 	 (output (exec-command cmd)))
-    (display cmd) (newline)
     (if (eof-object? output) '()
       (parse-recsel-output output))))
 
@@ -21,7 +20,6 @@
 	 (cmd (format #f "recins ~a ~a" 
 		      (options->string all-opts)
 		      database)))
-    (format #t "\ncommand: ~a\n" cmd)
     (exec-command cmd)))
 
 (define (record-to-options record)
